@@ -31,3 +31,6 @@ nav: false
 14. [熊伟（Wei Xiong）](https://ccc.princeton.edu/people/wei-xiong)（普林斯顿大学金融学讲席教授、经济学教授；研究行为金融、中国金融；[个人网站](http://www.princeton.edu/~wxiong/)）
 15. [Yuriy Gorodnichenko](https://eml.berkeley.edu/~ygorodni/)（加州大学伯克利分校经济学教授）
 16. [Alex Trew](https://www.alextrew.net/)（格拉斯哥大学经济学教授；研究空间经济学、经济史与经济增长）
+17. [约翰内斯·伯姆（Johannes Boehm）](https://jmboehm.github.io/#teaching)（日内瓦大学国际经济学教授；研究生产网络、企业与经济增长）
+18. [赫苏斯·费尔南德斯-比利亚韦德（Jesús Fernández-Villaverde）](https://www.lps.upenn.edu/degree-programs/meds/faculty/jesus-fernandez-villaverde)（宾夕法尼亚大学经济学教授；研究数量宏观经济学与 DSGE 模型；[教学资料](https://www.sas.upenn.edu/~jesusfv/teaching.html)）
+19. [奥德·加洛尔（Oded Galor）](https://odedgalor.com/)（布朗大学经济学教授；研究统一增长理论、人口与长期经济发展）

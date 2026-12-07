@@ -53,7 +53,7 @@ nav_order: 4
   }
 </style>
 
-请选择学习资源类别。进入分类页面后，可以直接访问课程、学者主页和会议网站。
+请选择学习资源类别。进入分类页面后，可以直接访问课程、学者主页、研究中心和会议网站。
 
 <div class="resource-category-grid">
   <a class="resource-category-card" href="{{ '/resources/qse/' | relative_url }}">
@@ -108,6 +108,12 @@ nav_order: 4
     <h2>经济学家</h2>
     <p>经济学、政治经济学与量化历史研究学者主页。</p>
     <span>查看学者 →</span>
+  </a>
+
+  <a class="resource-category-card" href="{{ '/resources/research-centers/' | relative_url }}">
+    <h2>研究中心</h2>
+    <p>经济学研究中心、研究项目与工作论文系列。</p>
+    <span>查看研究中心 →</span>
   </a>
 
   <a class="resource-category-card" href="{{ '/resources/conferences/' | relative_url }}">
